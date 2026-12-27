@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="326">
+<rect width="100%" height="100%" fill="#0d1220"/><rect x="24" y="24" width="1232" height="278" rx="16" fill="#161e33" stroke="#2a3760"/>
+<text x="48" y="84" font-family="sans-serif" font-size="36" font-weight="bold" fill="#ffb020">BotArena — Version comparison: Taktik → Taktik v2</text>
+<text x="48" y="150" font-family="monospace" font-size="21" fill="#e8ecf8">vs Sprint     X 198   Y 414   diff +216</text>
+<text x="48" y="184" font-family="monospace" font-size="21" fill="#e8ecf8">vs Marge      X 255   Y 476   diff +221</text>
+<text x="48" y="218" font-family="monospace" font-size="21" fill="#e8ecf8">vs Wall       X 268   Y 357   diff +89</text>
+<text x="48" y="252" font-family="monospace" font-size="21" fill="#e8ecf8">total: X 721   Y 1247   diff +526   (202 orders changed)</text></svg>

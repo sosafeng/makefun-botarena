@@ -1,0 +1,12 @@
+{
+  "name": "botarena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BotArena — a replayable duel arena for autonomous bots (sealed-bid delivery orders, seat-swapped rematch, replay by seed, leaderboard, version comparison).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/botarena.test.mjs",
+    "build": "node main.ts ./output"
+  },
+  "engines": { "node": ">=22" }
+}

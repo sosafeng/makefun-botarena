@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="428">
+<rect width="100%" height="100%" fill="#0d1220"/><rect x="24" y="24" width="1232" height="380" rx="16" fill="#161e33" stroke="#2a3760"/>
+<text x="48" y="84" font-family="sans-serif" font-size="36" font-weight="bold" fill="#ffb020">BotArena — Arena / live duel</text>
+<text x="48" y="150" font-family="monospace" font-size="21" fill="#e8ecf8">seed: 42   duel-log hash: 4b4da583</text>
+<text x="48" y="184" font-family="monospace" font-size="21" fill="#e8ecf8">Taktik vs Sprint — leg 1, order 17/30</text>
+<text x="48" y="218" font-family="monospace" font-size="21" fill="#e8ecf8">order: size 4, cost 12, ceiling 23</text>
+<text x="48" y="252" font-family="monospace" font-size="21" fill="#e8ecf8">Taktik bids PASS   Sprint bids PASS</text>
+<text x="48" y="286" font-family="monospace" font-size="21" fill="#e8ecf8">winner: none — no valid bid (pass / pass)</text>
+<text x="48" y="320" font-family="monospace" font-size="21" fill="#e8ecf8">capacity left (seats): 1 / 0   running score (seats): 31 – 8</text>
+<text x="48" y="354" font-family="monospace" font-size="21" fill="#e8ecf8">final: 62 – 16 (Taktik wins)</text></svg>

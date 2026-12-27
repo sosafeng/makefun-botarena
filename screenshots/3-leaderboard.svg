@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="394">
+<rect width="100%" height="100%" fill="#0d1220"/><rect x="24" y="24" width="1232" height="346" rx="16" fill="#161e33" stroke="#2a3760"/>
+<text x="48" y="84" font-family="sans-serif" font-size="36" font-weight="bold" fill="#ffb020">BotArena — Leaderboard (round-robin, both seat orders, seeds 1,2,3)</text>
+<text x="48" y="150" font-family="monospace" font-size="21" fill="#e8ecf8">1. Wall         W26 D0 L4   78 pts   avg 134.63</text>
+<text x="48" y="184" font-family="monospace" font-size="21" fill="#e8ecf8">2. Taktik v2    W24 D0 L6   72 pts   avg 166.73</text>
+<text x="48" y="218" font-family="monospace" font-size="21" fill="#e8ecf8">3. Marge        W22 D0 L8   66 pts   avg 180.5</text>
+<text x="48" y="252" font-family="monospace" font-size="21" fill="#e8ecf8">4. Taktik       W10 D0 L20   30 pts   avg 87.33</text>
+<text x="48" y="286" font-family="monospace" font-size="21" fill="#e8ecf8">5. Zufall-fix   W8 D0 L22   24 pts   avg 99.1</text>
+<text x="48" y="320" font-family="monospace" font-size="21" fill="#e8ecf8">6. Sprint       W0 D0 L30   0 pts   avg 18.67</text></svg>

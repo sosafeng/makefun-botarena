@@ -1,0 +1,96 @@
+{
+  "name": "BotArena",
+  "bounty": "Build BotArena: a replayable duel arena for autonomous bots",
+  "bountyUrl": "https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b",
+  "rewardUsd": 28,
+  "entryFeeUsd": 0,
+  "deadlineUtc": "2026-12-28T00:00:00Z",
+  "howToOpen": "Open game/index.html in desktop Chrome. Static files, no build step, no network.",
+  "screens": [
+    "Arena / live duel",
+    "Replay",
+    "Leaderboard",
+    "Version comparison",
+    "Developer"
+  ],
+  "bots": [
+    {
+      "id": "sprint",
+      "name": "Sprint",
+      "version": "1",
+      "blurb": "Bids cost+1 to win volume and bank many small profits."
+    },
+    {
+      "id": "marge",
+      "name": "Marge",
+      "version": "1",
+      "blurb": "Bids for margin, just under the ceiling; happy to lose thin orders."
+    },
+    {
+      "id": "taktik",
+      "name": "Taktik",
+      "version": "1",
+      "blurb": "Adapts to remaining capacity and orders left: cheap when capacity is plentiful, dear when it runs scarce."
+    },
+    {
+      "id": "zufall-fix",
+      "name": "Zufall-fix",
+      "version": "1",
+      "blurb": "Seeded pseudo-random bid in the valid range — same seed, same bids, every time."
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "version": "1",
+      "blurb": "Only takes orders with big headroom, then bids mid-range. Starves quietly otherwise."
+    },
+    {
+      "id": "taktik-v2",
+      "name": "Taktik v2",
+      "version": "2",
+      "blurb": "Taktik refined: prices by profit per capacity unit and saves capacity for fat orders late."
+    }
+  ],
+  "sampleDuel": {
+    "seed": "42",
+    "hash": "4b4da583",
+    "bots": [
+      {
+        "id": "taktik",
+        "name": "Taktik",
+        "version": "1"
+      },
+      {
+        "id": "sprint",
+        "name": "Sprint",
+        "version": "1"
+      }
+    ],
+    "totals": {
+      "A": 62,
+      "B": 16
+    },
+    "winner": "A"
+  },
+  "leaderboardTop": {
+    "id": "wall",
+    "name": "Wall",
+    "wins": 26,
+    "draws": 0,
+    "losses": 4,
+    "points": 78,
+    "scoreSum": 4039,
+    "duels": 30,
+    "avgScore": 134.63
+  },
+  "versionComparison": {
+    "x": "Taktik",
+    "y": "Taktik v2",
+    "totalX": 721,
+    "totalY": 1247,
+    "diff": 526,
+    "changedOrders": 202
+  },
+  "tests": "node --test tests/botarena.test.mjs",
+  "license": "MIT"
+}
